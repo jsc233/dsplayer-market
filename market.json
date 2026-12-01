@@ -2,7 +2,7 @@
   "name": "DsPlayer 综合插件市场",
   "desc": "dsplayer 插件市场（上游两条线合并镜像 · 只增不删 · 上游删包也能装）",
   "logo": "icons/market.png",
-  "updatedAt": "2026-11-29T18:04:09+08:00",
+  "updatedAt": "2026-12-01T13:12:23Z",
   "plugins": [
     {
       "id": "musick-api",
@@ -561,14 +561,14 @@
       "type": "apk",
       "category": "app",
       "pkg": "idm.internet.download.manager.plus",
-      "size": 56815021,
-      "url": "https://github.com/hjdhnx/dsplayer-plugin/releases/download/idmplus-18.2/idmplus-18.2-CN.apk",
+      "size": 33144379,
+      "url": "https://github.com/yydfys/dsplayer-market/releases/download/mirror-hjdhnx-20261201/idmplus-18.2-CN.apk",
       "icon": "icons/idmplus.png",
       "tags": [
         "下载",
         "应用"
       ],
-      "md5": "eaa6a2e119ffb38acb4ff44e4e92247e",
+      "md5": "ada9a9afaa1504b6fed8efdfc929738a",
       "changelog": "首录：IDM+ 18.2（versionCode 30249）CN 汉化版。包体 54MB，超出 packages/ 常规体量，首个走 GitHub Release 分发的条目（绝对 URL 直链，客户端 GitHub 加速代理兼容已验证）。",
       "platforms": [
         "android"
@@ -822,50 +822,50 @@
       "name": "DsPlayer 本体",
       "author": "DsPlayer",
       "desc": "影视聚合壳本体（Android）。插件式架构：播放器内核、爬虫引擎、源全部以插件形态安装。本条目永远只指向最新版（Android 禁止降级覆盖安装，低版本须先卸载再装）；历史版本保留在 NAS 共用目录，可自行下载后手动安装。",
-      "version": "1.2.4",
+      "version": "1.2.7",
       "type": "apk",
       "category": "app",
       "pkg": "com.dsplayer.ds_player",
-      "size": 20076147,
-      "url": "apk/DsPlayer-1.2.4-b124-arm64.apk",
+      "size": 20202948,
+      "url": "apk/DsPlayer-1.2.7-b127-arm64.apk",
       "icon": "icons/dsplayer.png",
       "tags": [
         "本体",
         "应用"
       ],
-      "md5": "3eb0223d2acecdc3b50f9fd8a31fee32",
+      "md5": "ad98c7a365a477ab3ff5e24b70938edd",
       "abis": [
         "arm64-v8a"
       ],
       "platforms": [
         "android"
       ],
-      "changelog": "自动上架：DsPlayer 本体 1.2.4（2026-11-28 09:20）。"
+      "changelog": "自动上架：DsPlayer 本体 1.2.7（2026-11-30 19:46）。"
     },
     {
       "id": "dsplayer-arm32",
       "name": "DsPlayer 本体（32 位）",
       "author": "DsPlayer",
       "desc": "影视聚合壳本体（Android / armeabi-v7a 32 位）。只在 32 位 Android 设备（老手机、32 位电视盒子）上出现；64 位设备请装标准版（id dsplayer）。",
-      "version": "1.2.4",
+      "version": "1.2.7",
       "type": "apk",
       "category": "app",
       "pkg": "com.dsplayer.ds_player",
-      "size": 20015467,
-      "url": "apk/DsPlayer-1.2.4-b124-arm32.apk",
+      "size": 20150788,
+      "url": "apk/DsPlayer-1.2.7-b127-arm32.apk",
       "icon": "icons/dsplayer.png",
       "tags": [
         "本体",
         "应用"
       ],
-      "md5": "69e545b455a61c570032dd4e7b23eee7",
+      "md5": "eccc1e0a058ab3a74c584931fe3dc64e",
       "abis": [
         "armeabi-v7a"
       ],
       "platforms": [
         "android"
       ],
-      "changelog": "自动上架：DsPlayer 本体（32 位） 1.2.4（2026-11-28 09:20）。"
+      "changelog": "自动上架：DsPlayer 本体（32 位） 1.2.7（2026-11-30 19:46）。"
     },
     {
       "id": "dsplayer-win",
@@ -893,21 +893,21 @@
       "name": "DsPlayer 本体（Windows 安装包）",
       "author": "DsPlayer",
       "desc": "影视聚合壳本体（Windows）安装包版：下载 exe 双击装到系统（自动关联文件、创建开始菜单与桌面快捷方式、可从「应用和功能」卸载）。与 id dsplayer-win（Windows 7z 绿色包，解压即用、免安装）二选一即可，互不冲突，本条目永远只指向最新版。",
-      "version": "1.2.0",
+      "version": "1.2.7",
       "type": "apk",
       "category": "app",
-      "size": 29504264,
-      "url": "apk/DsPlayer-1.2.0-windows-x64-setup.exe",
+      "size": 29632034,
+      "url": "apk/DsPlayer-1.2.7-windows-x64-setup.exe",
       "icon": "icons/dsplayer.png",
       "tags": [
         "本体",
         "应用"
       ],
-      "md5": "8c0f57a65f117d0060588e40d9cdebad",
+      "md5": "6ec5f65cb11970f9dedba7951f89af44",
       "platforms": [
         "win32"
       ],
-      "changelog": "自动上架：DsPlayer 本体（Windows 安装包） 1.2.0（2026-11-22 07:07）。"
+      "changelog": "自动上架：DsPlayer 本体（Windows 安装包） 1.2.7（2026-11-30 19:46）。"
     },
     {
       "id": "juku-lite",
@@ -1420,7 +1420,7 @@
       "category": "app",
       "pkg": "com.dsplayer.vm",
       "size": 131348314,
-      "url": "https://github.com/hjdhnx/dsplayer-plugin/releases/download/docker-vm-1.1.1/docker-vm-1.1.1.apk",
+      "url": "https://github.com/yydfys/dsplayer-market/releases/download/mirror-hjdhnx-20261201/docker-vm-1.1.1.apk",
       "icon": "icons/docker-vm.png",
       "tags": [
         "虚拟机",
@@ -1444,7 +1444,7 @@
       "type": "import",
       "category": "env",
       "size": 165187149,
-      "url": "https://github.com/hjdhnx/dsplayer-plugin/releases/download/captcha-bypass-1.1.2/captcha-bypass-1.1.2.zip",
+      "url": "https://github.com/yydfys/dsplayer-market/releases/download/mirror-hjdhnx-20261201/captcha-bypass-1.1.2.zip",
       "icon": "icons/captcha-bypass.png",
       "tags": [
         "OCR",
@@ -1469,7 +1469,7 @@
       "type": "import",
       "category": "env",
       "size": 164825119,
-      "url": "https://github.com/hjdhnx/dsplayer-plugin/releases/download/captcha-bypass-win-1.1.2/captcha-bypass-win-1.1.2.zip",
+      "url": "https://github.com/yydfys/dsplayer-market/releases/download/mirror-hjdhnx-20261201/captcha-bypass-win-1.1.2.zip",
       "icon": "icons/captcha-bypass.png",
       "tags": [
         "OCR",
@@ -2117,6 +2117,30 @@
       "category": "env",
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "iptv-service",
+      "name": "iPTV 直播源管理",
+      "author": "akiralereal / DsPlayer",
+      "desc": "自托管 IPTV 直播源聚合与分发（上游 akiralereal/iptv 5.3.0 精简包 8.8MB，GPL-3.0）：固定端口 1905、开机自启；管理台 http://127.0.0.1:1905/admin ，播放器订阅填 http://127.0.0.1:1905/interface.m3u ，节目单填 http://127.0.0.1:1905/playback.xml 。首次抓取约 1~2 分钟才出订阅（期间 404 属正常）。默认游客模式（咪咕 540p），管理台填咪咕账号可 720p；数据写在 server/node/iptv-data，覆盖升级不丢。需先装 nodejs 运行时。",
+      "version": "5.3.0",
+      "type": "server",
+      "category": "app",
+      "url": "packages/iptv-service-5.3.0.zip",
+      "size": 9249689,
+      "md5": "a33f78ad9e58e4b3b08621c2ff4b1a8c",
+      "changelog": "v5.3.0：上游 5.3.0 精简包（40MB→8.8MB，裁 puppeteer 依赖链改运行时懒加载，仅网页抓取类频道提示不可用）；固定端口 1905 + 开机自启；数据落 server/node/iptv-data（覆盖升级不丢）；dsp-start.js 自动把 ffmpeg-win 的 bin 注入 PATH，部分源解码/广播 AAC 转发可用。",
+      "tags": [
+        "服务",
+        "直播",
+        "IPTV",
+        "EPG"
+      ],
+      "icon": "icons/iptv-service.png",
+      "platforms": [
+        "android",
+        "win32"
       ]
     }
   ]
